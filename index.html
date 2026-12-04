@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joanne Tragas</title>
+<meta name="description" content="Joanne Tragas. Independent film and television development: documentary, film and scripted series.">
+<meta property="og:title" content="Joanne Tragas">
+<meta property="og:description" content="Independent film and television development. Documentary, film and scripted series.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Cpath d='M6 26V6h20v14H12v-8h8' fill='none' stroke='%23b8975a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=GFS+Didot&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one film title card. A hairline gold frame, Greek key bands top and bottom, everything else quiet. Single theme by choice. */
+:root{
+  color-scheme:dark;
+  --ink:#0b0b0c; --char:#151517; --gold:#b8975a; --gold-dim:#7a6843; --bone:#e9e2d3; --mute:#9c968a;
+  --display:"Cinzel","Trajan Pro","Times New Roman",serif;
+  --text:"GFS Didot","Didot","Bodoni MT",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0}
+html{height:100%}body{min-height:100%}
+body{background:var(--ink);color:var(--bone);font-family:var(--text);line-height:1.6;display:flex;padding:clamp(16px,3vw,40px)}
+a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-dim)}
+a:hover{border-bottom-color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.card{position:relative;overflow:hidden;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:clamp(28px,5vh,56px);
+  border:1px solid var(--gold-dim);background:radial-gradient(ellipse at 50% 38%,var(--char),var(--ink) 70%);
+  padding:clamp(20px,4vw,44px) clamp(16px,4vw,48px);text-align:center}
+.key{width:100%;height:14px;color:var(--gold-dim);flex:none}
+.brand{display:flex;flex-direction:column;align-items:center;gap:18px}
+.brand .mark{font-family:var(--display);font-weight:400;color:var(--gold);letter-spacing:.34em;margin-right:-.34em;
+  font-size:clamp(1.3rem,4.6vw,3.1rem);line-height:1.15}
+.brand .sub{font-family:var(--display);color:var(--gold);letter-spacing:.7em;margin-right:-.7em;font-size:clamp(.7rem,1.6vw,1rem)}
+.rule{width:min(220px,50vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.card>*{position:relative;z-index:1}
+.bust{position:absolute!important;z-index:0!important;right:-4vw;bottom:0;width:36vw;max-width:680px;height:auto;opacity:.6;display:none;pointer-events:none}
+@media (min-width:1100px){.bust{display:block}}
+.tag{font-style:italic;color:var(--bone);font-size:clamp(1.8rem,4.3vw,3rem);line-height:1.3;letter-spacing:.03em;margin:6px 0}
+.tag span{display:block}
+.tag span+span{color:var(--gold)}
+.who{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:32rem}
+.who h1{font-family:var(--display);font-weight:500;letter-spacing:.3em;margin-right:-.3em;font-size:clamp(1.25rem,2.8vw,1.8rem);color:var(--bone)}
+.role{font-family:var(--display);font-size:.78rem;letter-spacing:.26em;margin-right:-.26em;color:var(--mute);text-transform:uppercase}
+.who p{color:#cfc8b9;font-size:1.14rem;text-wrap:balance;margin-top:6px}
+.forms{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;list-style:none;padding:0;
+  font-family:var(--display);font-size:.78rem;letter-spacing:.34em;color:var(--gold)}
+.forms li+li::before{content:"\00B7";margin-right:26px;color:var(--gold-dim)}
+.contact{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:1.05rem}
+.contact small{margin-top:14px;font-size:.78rem;color:var(--mute);font-style:italic}
+.contact span{font-family:var(--display);font-size:.68rem;letter-spacing:.34em;color:var(--mute);text-transform:uppercase}
+@media (max-width:480px){.forms li+li::before{display:none}.brand .mark{letter-spacing:.2em;margin-right:-.2em}}
+</style>
+
+<main class="card">
+  <img class="bust" src="socrates.webp" alt="" width="944" height="818">
+  <svg class="key" aria-hidden="true"><defs><pattern id="k" width="28" height="14" patternUnits="userSpaceOnUse"><path d="M0 13H28M4 13V1h20v8H11V5h8" fill="none" stroke="currentColor" stroke-width="1.2"/></pattern></defs><rect width="100%" height="14" fill="url(#k)"/></svg>
+
+  <header class="brand">
+    <h1 class="mark">JOANNE TRAGAS</h1>
+    <div class="role">Independent Film &amp; Television Development</div>
+    <div class="rule"></div>
+    <p class="tag"><span>Question Everything.</span><span>Pursue the Truth.</span></p>
+    <div class="rule"></div>
+  </header>
+
+  <section class="who">
+    <p>Developing compelling stories at the intersection of investigative research, human experience and institutional accountability.</p>
+  </section>
+
+  <ul class="forms" aria-label="Formats">
+    <li>DOCUMENTARY</li><li>FILM</li><li>SCRIPTED SERIES</li>
+  </ul>
+
+  <footer class="contact">
+    <span>Professional inquiries</span>
+    <a href="mailto:joanne@joannetragas.com">joanne@joannetragas.com</a>
+  </footer>
+
+  <svg class="key" aria-hidden="true"><rect width="100%" height="14" fill="url(#k)"/></svg>
+</main>
+
+</body>
+</html>
